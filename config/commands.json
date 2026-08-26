@@ -1,0 +1,20 @@
+{
+    "commands": {
+        "open youtube": {
+            "response": "Opening YouTube.",
+            "action": "https://www.youtube.com"
+        },
+        "open google": {
+            "response": "Opening Google.",
+            "action": "https://www.google.com"
+        },
+        "open github": {
+            "response": "Opening GitHub.",
+            "action": "https://github.com"
+        },
+        "open linkedin": {
+            "response": "Opening LinkedIn.",
+            "action": "https://www.linkedin.com"
+        }
+    }
+}
